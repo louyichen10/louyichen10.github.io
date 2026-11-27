@@ -160,5 +160,14 @@ Thank you for visiting my page! Please feel free to explore my publications and 
 
 <span id="contact"></span>
 
+# 💼 Teaching
+
+**Teaching Assistant**, Nanyang Technological University, Singapore — *Aug 2026 – Nov 2026*
+
+- MH1200: Linear Algebra I (Tutorials)
+  
+- MH1805: Calculus (Tutorials)
+
+
 # 📧 Contact
 **Email:** [louyichen10@outlook.com]
