@@ -65,6 +65,8 @@ Thank you for visiting my page! Please feel free to explore my publications and 
 
 ### 2026
 
+- Lou, Y., Zhu, H., & Song, X. (2026). *Simultaneous estimation and variable selection for interval-censored competing risk data*. Statistics in Medicine, Online. 
+  
 - Lou, Y., Du, M., & Sun, J. (2026). *Semiparametric regression analysis of clustered interval-censored failure time data with random change points and application to breast cancer study*. Statistica Sinica, Online.
 
 - Lou, Y., Du, M., Zhao, H., & Sun, J. (2026). *Transfer learning estimation of the accelerated failure time model based on high-dimensional data*. Biometrics, 82(2): ujag103.
