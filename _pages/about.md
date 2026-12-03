@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span> 
 
-Hello! I’m **Yichen Lou (娄怡晨)**, a researcher in Statistics passionate about developing practical and flexible methods for complex data problems. I am currently a Research Fellow at the [School of Physical and Mathematical Sciences, Nanyang Technological University (NTU)](https://www.ntu.edu.sg/spms), Singapore, working under the supervision of [Prof. Liming Xiang](https://personal.ntu.edu.sg/lmxiang/). Before joining NTU, I was a Postdoctoral Fellow at the [Department of Statistics and Data Science, The Chinese University of Hong Kong (CUHK)](https://www.sta.cuhk.edu.hk/), where I worked with [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) and [Dr. Huichen Zhu](https://www.sta.cuhk.edu.hk/peoples/hczhu/).
+Hello! I’m **Yichen Lou (娄怡晨)**, a statistics researcher passionate about developing practical and flexible methods for complex data problems. I am currently a Research Fellow at the [Department of Industrial Systems and Engineering Management, National University of Singapore (NUS)](https://cde.nus.edu.sg/isem/), working under the supervision of [Prof. Zhisheng Ye](https://cde.nus.edu.sg/isem/staff/ye-zhisheng/). Prior to joining NUS, I was a Research Fellow at the [School of Physical and Mathematical Sciences, Nanyang Technological University (NTU)](https://www.ntu.edu.sg/spms), where I worked with [Prof. Liming Xiang](https://personal.ntu.edu.sg/lmxiang/). Before that, I was a Postdoctoral Fellow at the [Department of Statistics and Data Science, The Chinese University of Hong Kong (CUHK)](https://www.sta.cuhk.edu.hk/), where I worked with [Prof. Xinyuan Song](https://www.sta.cuhk.edu.hk/peoples/xysong/) and [Dr. Huichen Zhu](https://www.sta.cuhk.edu.hk/peoples/hczhu/).
 
 I received my Ph.D. in [Statistics at Jilin University](https://math.jlu.edu.cn/index.htm), China, under the supervision of [Prof. Shishun Zhao](https://math.jlu.edu.cn/info/1061/9061.htm), [Dr. Peijie Wang](https://math.jlu.edu.cn/info/1062/9184.htm), and [Dr. Mingyue Du](https://math.jlu.edu.cn/info/1062/13162.htm). I’m incredibly fortunate to have been mentored by [Prof. Jianguo Sun](https://www.sustech.edu.cn/en/faculties/sunjianguo.html), a person of immense brilliance, integrity and genuine warmth. He has guided me into becoming a much better person, shaping both my perspective on research and my worldview. His wisdom and kindness have illuminated so much for me and left an indelible mark on my life, and I’m profoundly grateful for his mentorship and honored by his continued guidance and support.
 I also have the joy of working alongside [Dr. Yuqing Ma](), a wonderful collaborator and one of my dearest friends, whose enthusiasm and companionship bring so much brightness and energy to everything we do together. I was also fortunate to receive dedicated guidance from [Prof. Liming Xiang](https://personal.ntu.edu.sg/lmxiang/) during my doctoral studies. Her generosity and wisdom have had a profound impact on me. Having these remarkable and inspiring people by my side is something I will always cherish.
@@ -42,17 +42,20 @@ Thank you for visiting my page! Please feel free to explore my publications and 
 
 # 💻 Experience
 
-- **Research Fellow**, Nanyang Technological University, Singapore — *Jul 2025 – Present*  
+- **Research Fellow**, National University of Singapore, Singapore — *Dec 2026 – Present*  
+  Supervisor: Prof. Zhisheng Ye
+  
+- **Research Fellow**, Nanyang Technological University, Singapore — *Jul 2025 – Nov 2026*  
   Supervisor: Prof. Liming Xiang
 
 - **Postdoctoral Fellow**, Chinese University of Hong Kong, Hong Kong — *Jul 2024 – Jun 2025*  
-  Supervisor: Prof. Xinyuan Song, Dr. Huichen Zhu
+  Supervisors: Prof. Xinyuan Song, Dr. Huichen Zhu
 
 - **Visiting Ph.D. Student**, Nanyang Technological University, Singapore — *Feb 2023 – Feb 2024*  
   Supervisor: Prof. Liming Xiang
 
 - **Intern Researcher**, Weichai Power Co., Ltd., Shandong, China — *Jul 2021 – Sep 2021*  
-  Supervisor: Dr. Chenguang Huang, Dr. Yang Zhou
+  Supervisors: Dr. Chenguang Huang, Dr. Yang Zhou
 
 - **Exchange Student**, Michigan State University, USA — *Aug 2018 – Dec 2018*  
   Supervisor: Prof. Yuying Xie
